@@ -149,4 +149,4 @@ This project is not affiliated with Riot Games. League of Legends is a trademark
 
 For issues and questions:
 - Check the [Riot Games API documentation](https://developer.riotgames.com/)
-- Open an issue in this [repository](https://github.com/yshi50/league-data-mcp)
+- Open an issue in this [repository](https://github.com/syy674998887/league-data-mcp)
