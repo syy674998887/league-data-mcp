@@ -33,7 +33,7 @@ uvx install league-data-mcp
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yshi50/league-data-mcp.git
+   git clone https://github.com/syy674998887/league-data-mcp.git
    cd league-data-mcp
    ```
 
