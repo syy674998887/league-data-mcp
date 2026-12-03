@@ -1,5 +1,7 @@
 # League-Data-MCP
 
+![MCP server](https://img.shields.io/badge/Format-MCP%20server-30363d?style=flat) [![Python 3.13+](https://img.shields.io/badge/Python-3.13%2B-3978a8?style=flat)](pyproject.toml) [![Riot Games API](https://img.shields.io/badge/Data-Riot%20Games%20API-30363d?style=flat)](https://developer.riotgames.com/)
+
 A Model Context Protocol (MCP) server that provides access to League of Legends game data through the Riot Games API.
 
 ## Features
